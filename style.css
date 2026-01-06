@@ -76,3 +76,39 @@ footer{
     background-color: oklch(93.2% 0.032 255.585);
     color: oklch(14.1% 0.005 285.823);
 }
+/*Table Styling*/
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+.tableSep td{
+    background-color: oklch(81.1% 0.111 293.571);
+    color: black;
+    font-weight: bold;
+}
+th, td {
+    padding: 12px 20px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: oklch(89.7% 0.196 126.665);
+    color: black;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+td {
+    color: #333;
+}
